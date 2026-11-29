@@ -311,7 +311,7 @@ void loop() {
 
 Screen recording: [arduino-demo.mp4](videos/arduino-demo.mp4)
 
-Wokwi project link: *(paste your Arduino Wokwi link here)*
+Wokwi project link: https://wokwi.com/projects/481967755182028801
 
 ### ESP32 circuit (Parking Lot)
 
@@ -319,7 +319,7 @@ Wokwi project link: *(paste your Arduino Wokwi link here)*
 
 Screen recording: [esp32-demo.mp4](videos/esp32-demo.mp4)
 
-Wokwi project link: *(paste your ESP32 Wokwi link here)*
+Wokwi project link; https://wokwi.com/projects/481998636084599809
 
 ### Observations
 
