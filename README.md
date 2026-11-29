@@ -346,8 +346,8 @@ This project shows how sensors (inputs) combined with decision logic can control
 ├── esp32/
 │   └── parking.ino
 ├── images/
-│   ├── arduino-circuit.png
-│   └── esp32-circuit.png
+│   ├── arduino-circuit.jpg
+│   └── esp32-circuit.jpg
 └── videos/
     ├── arduino-demo.mp4
     └── esp32-demo.mp4
