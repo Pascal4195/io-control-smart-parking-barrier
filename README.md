@@ -319,7 +319,7 @@ Wokwi project link: https://wokwi.com/projects/481967755182028801
 
 Screen recording: [esp32-demo.mp4](videos/esp32-demo.mp4)
 
-Wokwi project link; https://wokwi.com/projects/481998636084599809
+Wokwi project link: https://wokwi.com/projects/481998636084599809
 
 ### Observations
 
