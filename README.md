@@ -307,7 +307,7 @@ void loop() {
 
 ### Arduino circuit (Entrance Gate)
 
-![Arduino circuit](images/arduino-circuit.png)
+![Arduino circuit](images/arduino-circuit.jpg)
 
 Screen recording: [arduino-demo.mp4](videos/arduino-demo.mp4)
 
@@ -315,7 +315,7 @@ Wokwi project link: https://wokwi.com/projects/481967755182028801
 
 ### ESP32 circuit (Parking Lot)
 
-![ESP32 circuit](images/esp32-circuit.png)
+![ESP32 circuit](images/esp32-circuit.jpg)
 
 Screen recording: [esp32-demo.mp4](videos/esp32-demo.mp4)
 
