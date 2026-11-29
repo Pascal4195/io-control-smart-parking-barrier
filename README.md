@@ -4,7 +4,7 @@
 **Outputs used: red LEDs and an RGB LED only**
 
 **Author:** Praise Ndukwe
-** Matric Number:** U23MTE1043
+**Matric Number:** U23MTE1043
 **Course:** Mechatronics Engineering, AFIT Kaduna
 **Simulator used:** Wokwi (https://wokwi.com)
 
